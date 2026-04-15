@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.so
+
+# Model weights / checkpoints
+*.pth
+*.pt
+benchmark/checkpoints/
+pt/
+
+# Logs and runtime outputs
+log/
+result/
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/

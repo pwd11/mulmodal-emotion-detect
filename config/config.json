@@ -1,0 +1,41 @@
+{
+  "datasetCommonParams": {
+    "emo_data": {
+      "featurePath": "../emo_data",
+      "feature_dims": [512, 2, 3],
+      "train_samples": 0,
+      "num_classes": 7,
+      "KeyEval": "Acc_7"
+    }
+  },
+  "emoe": {
+    "commonParams": {
+      "early_stop": 10,
+      "update_epochs": 10,
+      "fusion_method": "sum",
+      "temperature": 0.1
+    },
+    "datasetParams": {
+      "emo_data": {
+        "batch_size": 32,
+        "learning_rate": 0.0003,
+        "patience": 5,
+        "weight_decay": 0.0001,
+        "dropout": 0.1,
+        "d_model": 256,
+        "cbam_reduction": 16,
+        "fea_dim": 512,
+        "fea_len": 18,
+        "frame_size": 112,
+        "fusion_method": "sum",
+        "emo_split_ratio": {
+          "train": 0.8,
+          "valid": 0.0,
+          "test": 0.2
+        },
+        "emo_split_by_subject": false,
+        "emo_valid_source": "test"
+      }
+    }
+  }
+}
